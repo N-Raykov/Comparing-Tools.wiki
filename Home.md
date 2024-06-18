@@ -78,6 +78,11 @@ And to encourage its own exploration something happened to the entropy coefficie
 
 ![image](https://github.com/N-Raykov/Comparing-Tools/assets/85068918/0d2ced50-ea41-48b8-a3db-526c596b25a6)
 
+After a few final changes the SAC algorithm is behaving exactly like it is supposed to for its settings:
+
+![image](https://github.com/N-Raykov/Comparing-Tools/assets/85068918/18b8f473-fa20-4945-813f-f45bd095375d)
+![image](https://github.com/N-Raykov/Comparing-Tools/assets/85068918/144e4720-b4fd-47d8-ab66-ce6bcc5286fb)
+
 
 # Summary
 
